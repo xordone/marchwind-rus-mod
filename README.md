@@ -14,10 +14,9 @@
 
 Установка
 
-1. Скачайте актуальный архив с модом из раздела **[Releases](https://github.com/xordone/marchwind-rus-mod/releases)** (или склонируйте репозиторий).
-2. Распакуйте содержимое архива в директорию модов вашей копии MARCHWIND 64 (папка mods в каталоге игры или пользовательской директории данных).
-3. Запустите игру, откройте меню настроек / управления модами (Mods), активируйте русификатор и выберите русский язык в настройках локализации.
-4. Перезапустите игру, если изменения шрифтов или интерфейса не применились сразу.
+1. Скачайте файл `.srw64mod` из раздела **[Releases](https://github.com/xordone/marchwind-rus-mod/releases)**. Распаковывать его не нужно.
+2. Перетащите файл на окно игры или положите его в папку MOD.
+3. Перезапустите игру и выберите «Русский» в настройках языка.
 
 Известные особенности и ограничения
 
@@ -29,6 +28,7 @@
 • Мод создан фанатами для фанатов и распространяется бесплатно.
 • Оригинальная игра Super Robot Wars 64 принадлежит Banpresto / Bandai Namco Entertainment.
 • Проект MARCHWIND 64 (srw64-recomp) разработан dyzz и сообществом контрибьюторов.
+• Шрифт заголовков: Mister Brush © GGBotNet, SIL Open Font License 1.1.
 
 Russian Language Mod for **[MARCHWIND 64](https://github.com/dyzz/srw64-recomp)** (Super Robot Wars 64)
 
@@ -36,9 +36,9 @@ An unofficial Russian localization mod for **[MARCHWIND 64](https://github.com/d
 
 Installation
 
-1. Download the latest archive from the **[Releases page](https://github.com/xordone/marchwind-rus-mod/releases)**.
-2. Extract the mod folder into the mods directory of your MARCHWIND 64 installation.
-3. Launch the game, enable the mod in the Mods menu, and select Russian in the language settings.
+1. Download the `.srw64mod` file from the **[Releases page](https://github.com/xordone/marchwind-rus-mod/releases)**. There's no need to unpack it.
+2. Drag the file onto the game window, or put it in the MOD folder.
+3. Restart the game, then choose «Русский» in the language settings.
 
 Disclaimer
 
