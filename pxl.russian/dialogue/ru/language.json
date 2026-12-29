@@ -1,6 +1,9 @@
 {
   "schema": "srw64.language.v1",
   "locale": "ru",
-  "name": "pxl",
-  "fallback": "en"
+  "name": "Русский",
+  "fallback": "en",
+  "fonts": {
+    "title": "fonts/MisterBrush.ttf"
+  }
 }

@@ -30,6 +30,10 @@
 • Оригинальная игра Super Robot Wars 64 принадлежит Banpresto / Bandai Namco Entertainment.
 • Проект MARCHWIND 64 (srw64-recomp) разработан dyzz и сообществом контрибьюторов.
 
+Лицензия
+
+• Мод распространяется под лицензией [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
+
 Russian Language Mod for **[MARCHWIND 64](https://github.com/dyzz/srw64-recomp)** (Super Robot Wars 64)
 
 An unofficial Russian localization mod for **[MARCHWIND 64](https://github.com/dyzz/srw64-recomp)** (`srw64-recomp`), the native recompilation of Super Robot Wars 64 (N64).
@@ -39,6 +43,10 @@ Installation
 1. Download the latest archive from the **[Releases page](https://github.com/xordone/marchwind-rus-mod/releases)**.
 2. Extract the mod folder into the mods directory of your MARCHWIND 64 installation.
 3. Launch the game, enable the mod in the Mods menu, and select Russian in the language settings.
+
+License
+
+• This mod is licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Disclaimer
 

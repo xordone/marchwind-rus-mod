@@ -1,14 +1,17 @@
 {
   "schema": "srw64.mod.v1",
   "id": "pxl.russian",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "name": {
-    "ru": "pxl",
-    "en": "pxl language"
+    "ru": "Русский язык",
+    "en": "Russian language"
   },
   "description": {
-    "ru": "pxl",
-    "en": "Adds pxl as a reading language."
+    "ru": "Перевод игры на русский язык: сюжет, реплики в бою и интерфейс.",
+    "en": "Adds Russian as a reading language: story, battle lines and interface."
   },
-  "authors": []
+  "authors": [
+    "xordone"
+  ],
+  "license": "CC-BY-4.0"
 }
