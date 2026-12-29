@@ -1,0 +1,7 @@
+# Ignore everything except the files tracked in the repo and the working tree files
+*
+!/.gitignore
+!/README.md
+!/pxl.russian/
+!/pxl.russian/**
+!/pxl.russian-0.1.0.srw64mod
